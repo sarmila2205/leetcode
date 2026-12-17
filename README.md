@@ -25,4 +25,8 @@
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/sarmila2205/leetcode/tree/master/0004-median-of-two-sorted-arrays) |
+## Math
+|  |
+| ------- |
+| [0009-palindrome-number](https://github.com/sarmila2205/leetcode/tree/master/0009-palindrome-number) |
 <!---LeetCode Topics End-->
