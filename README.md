@@ -15,6 +15,7 @@
 | [0010-regular-expression-matching](https://github.com/sarmila2205/leetcode/tree/master/0010-regular-expression-matching) |
 | [0013-roman-to-integer](https://github.com/sarmila2205/leetcode/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/sarmila2205/leetcode/tree/master/0014-longest-common-prefix) |
+| [0020-valid-parentheses](https://github.com/sarmila2205/leetcode/tree/master/0020-valid-parentheses) |
 ## Sliding Window
 |  |
 | ------- |
@@ -59,4 +60,12 @@
 |  |
 | ------- |
 | [0010-regular-expression-matching](https://github.com/sarmila2205/leetcode/tree/master/0010-regular-expression-matching) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/sarmila2205/leetcode/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/sarmila2205/leetcode/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
